@@ -24,13 +24,12 @@ export function Hero() {
         </div>
 
         <h1 className="text-balance text-5xl font-bold leading-tight tracking-tight text-foreground md:text-7xl">
-          Clean logging for{" "}
-          <span className="text-primary">Node.js</span>
+          Logging made{" "}
+          <span className="text-primary">simple.</span>
         </h1>
 
         <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground md:text-xl">
-          A simple, elegant logging utility that gives your Node.js applications
-          beautiful, customizable console output with multiple log types.
+          A simple API to help make logging look colorful and simple.
         </p>
 
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">

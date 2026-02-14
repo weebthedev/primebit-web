@@ -25,7 +25,7 @@ export function Footer() {
             npm
           </a>
           <a
-            href="https://github.com"
+            href="https://github.com/weebthedev/primebit.js"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs text-muted-foreground transition-colors hover:text-foreground"
